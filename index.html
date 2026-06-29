@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Auth Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- LOGIN -->
+        <form id="loginForm" class="form">
+            <div class="top">
+                <h1>Welcome Back</h1>
+                <h2>Login to Fit Track Pro</h2>
+            </div>
+
+            <div class="mid">
+                <div class="mid1">
+                    <label for="username">Username</label>
+                    <input type="text" id="loginUsername" placeholder="Username">
+                </div>
+                <div class="mid2">
+                    <label for="password">Password</label>
+                    <input type="password" id="loginPassword" placeholder="Password">
+                </div>
+            </div>
+
+            <div class="bottom">
+                <button type="submit">Login</button>
+                <p>Don't have an account? <span id="showRegister">Register</span></p>
+            </div>
+        </form>
+
+        <!-- REGISTER -->
+        <form id="registerForm" class="form active">
+            <div class="top">
+                <h1>Create Account</h1>
+                <h2>Join Fit Track Pro</h2>
+            </div>
+
+            <div class="mid">
+                <div class="mid1">
+                    <label for="username">Choose a Username</label>
+                    <input type="text" id="regUsername" placeholder="Username">
+                </div>
+                <div class="mid2">
+                    <label for="password">Password</label>
+                    <input type="password" id="regPassword" placeholder="Password">
+                </div>
+            </div>
+
+            <div class="bottom">
+                <button style="background-color: rgb(23, 216, 23);" type="submit">Register</button>
+                <p>Already have an account? <span id="showLogin">Login</span></p>
+            </div>
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
